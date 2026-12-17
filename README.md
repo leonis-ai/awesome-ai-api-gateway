@@ -62,6 +62,11 @@ LLM API 管理与分发系统的鼻祖项目。支持 OpenAI、Azure、Anthropic
 
 大模型 API 网关，把多种模型统一成 OpenAI 兼容接口、Claude 接口、Gemini 接口三套出口。协议转换覆盖比较全。
 
+### [ai-panel](https://github.com/ai-dashboad/ai-panel)
+![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=flat-square&label=%E2%98%85) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+开源自托管的 AI API 网关 / Token 中转站系统（Go Kratos + React，MIT）。一个入口同时提供 OpenAI 与 Anthropic 兼容接口并支持跨协议转换，多上游密钥池带冷却、熔断与自动故障转移。计费上按「模型成本 × 分组倍率 × 客户倍率」扣费，预付余额先冻结再结算，配合 RPM/TPM 限流，适合对外按量售卖 Token。
+
 ---
 
 ## 高性能路由层
