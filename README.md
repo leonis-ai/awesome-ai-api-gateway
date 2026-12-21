@@ -122,6 +122,7 @@ AI API 身份网关，反代过程中规范化设备指纹与遥测数据。关�
 |---|---|
 | [**Leonis AI**](https://ai.svtun.cn) | Claude / OpenAI / Gemini / Grok 四家聚合共 [114 个模型](https://leonis-ai.github.io/models.html)，双协议兼容，原生支持 Claude Code 与 Codex CLI，国内直连，Prompt 缓存完整支持，用量明细可查 |
 | [OpenRouter](https://openrouter.ai) | 模型覆盖面最广，统一 OpenAI 协议，按量计费 |
+| [Ace Data Cloud](https://docs.acedata.cloud/zh-Hans/quickstart) | 托管多模型 Chat Completions 接口，复用 OpenAI SDK；图像和视频使用独立 API，用量按模型与参数扣 Credits。 |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | 免费的网关层，提供缓存、限流、日志，但不提供模型本身 |
 
 > 💡 **自建 vs 托管怎么选？**
